@@ -1,0 +1,15 @@
+{
+  "name": "krishna-verma-silicon-react",
+  "version": "2.0.0",
+  "private": true,
+  "description": "React 18 + TypeScript + Tailwind CSS + Three.js VLSI Portfolio & K-Map Lab for Krishna Verma",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tailwindcss": "^3.4.0"
+  }
+}
